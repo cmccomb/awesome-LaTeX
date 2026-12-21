@@ -1,9 +1,9 @@
 name: awesome-lint
 on:
   pull_request:
-    branches: [master]
+    branches: [main]
   pull:
-    branches: [master]
+    branches: [main]
 jobs:
   Awesome_Lint:
     runs-on: ubuntu-latest
